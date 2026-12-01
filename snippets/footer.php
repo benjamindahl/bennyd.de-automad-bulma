@@ -42,8 +42,8 @@
 		</div>
 	</footer>
 	<script src="/vendor/components/jquery/jquery.slim.min.js"></script>
-	<script src="/packages/dahmen/automad-bulma/dist/bulma-carousel.min.js"></script>
-	<script src="/packages/dahmen/automad-bulma/dist/automad-bulma.js"></script>
+	<script src="/packages/bennyd/portfolio/dist/bulma-carousel.min.js"></script>
+	<script src="/packages/bennyd/portfolio/dist/portfolio.js"></script>
 	@{ itemsFooter }
 </body>
 </html>

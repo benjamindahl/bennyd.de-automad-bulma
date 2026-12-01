@@ -1,0 +1,1 @@
+(()=>{$(".navbar-burger").click(function(){$(".navbar-burger").toggleClass("is-active"),$(".navbar-menu").toggleClass("is-active")});$(".carousel-item").length>1&&(a=bulmaCarousel.attach());var a;})();
