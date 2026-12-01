@@ -1,0 +1,29 @@
+@import "@fontsource/fira-code/latin-400.css";
+@import "@fontsource/fira-code/latin-ext-400.css";
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #ffffff;
+	color: #000000;
+	font-family: 'Fira Code', monospace;
+}
+
+.coming-soon {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 2rem;
+	text-align: center;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	font-size: clamp(1rem, 2.5vw, 1.5rem);
+}

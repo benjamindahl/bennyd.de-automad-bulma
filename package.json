@@ -5,13 +5,15 @@
   "description": "Build setup for BennyD Portfolio Automad theme",
   "scripts": {
     "build:css": "sass src/scss/main.scss dist/portfolio.css --style=compressed --no-source-map",
+    "build:coming-soon": "esbuild src/css/coming-soon.css --bundle --minify --loader:.woff2=file --loader:.woff=file --asset-names=fonts/[name] --outfile=dist/coming-soon.css",
     "build:js": "esbuild src/js/main.js --bundle --minify --outfile=dist/portfolio.js",
-    "build": "npm run build:css && npm run build:js",
+    "build": "npm run build:css && npm run build:coming-soon && npm run build:js",
     "watch:css": "sass src/scss/main.scss dist/portfolio.css --watch",
     "watch:js": "esbuild src/js/main.js --bundle --outfile=dist/portfolio.js --watch",
     "watch": "npm run watch:css & npm run watch:js & wait"
   },
   "devDependencies": {
+    "@fontsource/fira-code": "^5.3.0",
     "esbuild": "^0.25.0",
     "sass": "^1.86.0"
   }
