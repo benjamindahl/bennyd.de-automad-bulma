@@ -387,7 +387,8 @@ p.cv-hero__meta,
 		counter-increment: cv-win;
 		display: flex;
 		align-items: center;
-		gap: 8px;
+		row-gap: 0;
+		column-gap: 8px;
 
 		&::before {
 			content: counter(cv-win, upper-alpha);
@@ -495,25 +496,26 @@ p.cv-org__meta {
 	line-height: 1.35;
 }
 
-.cv-role-row {
+.cv-role-row,
+.cv-entry-row {
+	--am-flex-gap: 0px;
 	margin: 16px 0 4px;
 
 	> am-layout-section > am-flex {
 		display: flex;
-		flex-wrap: wrap;
-		justify-content: space-between;
-		align-items: baseline;
-		gap: 8px;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 2px;
+		margin: 0;
 		width: 100%;
 	}
 
-	am-2-3 {
-		flex: 1 1 auto;
-		min-width: 0;
-	}
-
+	am-2-3,
 	am-1-3 {
-		flex: 0 0 auto;
+		width: 100%;
+		flex: none;
+		min-width: 0;
+		padding: 0;
 	}
 
 	h4 {
@@ -523,12 +525,55 @@ p.cv-org__meta {
 		line-height: 1.3;
 	}
 
-	p.cv-role-date {
+	p.cv-role-date,
+	p.cv-entry-date {
 		margin: 0;
 		font-size: 13.125px;
 		font-weight: 700;
 		line-height: 1.3;
 		white-space: nowrap;
+	}
+}
+
+.cv-entry-row--compact {
+	margin: 0 0 8px;
+
+	&:last-child {
+		margin-bottom: 0;
+	}
+
+	p {
+		margin: 0;
+		max-width: none;
+	}
+}
+
+@media (min-width: 640px) {
+	.cv-role-row,
+	.cv-entry-row {
+		> am-layout-section > am-flex {
+			flex-direction: row;
+			flex-wrap: nowrap;
+			justify-content: space-between;
+			align-items: baseline;
+			gap: 0;
+			column-gap: 16px;
+		}
+
+		am-2-3 {
+			width: auto;
+			flex: 1 1 0%;
+		}
+
+		am-1-3 {
+			width: auto;
+			flex: 0 0 auto;
+			text-align: right;
+		}
+	}
+
+	.cv-entry-row--compact {
+		margin: 0 0 4px;
 	}
 }
 
