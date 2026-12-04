@@ -44,4 +44,6 @@
 	</div>
 </main>
 
-<@ snippets/footer.php @>
+	@{ itemsFooter }
+</body>
+</html>
