@@ -28,7 +28,9 @@
 	color: var(--cv-ink);
 	font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 	font-size: 13.125px;
+	font-weight: 400;
 	line-height: 1.45;
+	letter-spacing: 0.01em;
 	padding: 24px 16px 40px;
 
 	*,
@@ -164,22 +166,26 @@
 	gap: 10px;
 }
 
-.cv-pdf-btn {
+.cv-pdf-btn,
+.cv-top-btn {
 	display: inline-block;
 	background: var(--cv-ink);
 	color: #ffffff;
 	padding: 6px 12px;
 	border: var(--cv-border);
 	box-shadow: 3px 3px 0 #000000;
+	font-weight: 700;
 	text-decoration: none;
 	line-height: 1.2;
 
 	&:hover {
 		background: #ffffff;
 		color: var(--cv-ink);
+		text-decoration: none;
 	}
 }
 
+.cv-home-btn,
 .cv-lang-btn {
 	display: inline-flex;
 	align-items: center;
@@ -189,12 +195,14 @@
 	padding: 6px 10px;
 	border: var(--cv-border);
 	box-shadow: 3px 3px 0 #000000;
+	font-weight: 700;
 	text-decoration: none;
 	line-height: 1.2;
 
 	&:hover {
 		background: var(--cv-ink);
 		color: #ffffff;
+		text-decoration: none;
 	}
 }
 
@@ -644,18 +652,29 @@ h3.cv-subheading {
 		margin: 0;
 	}
 
-	a {
-		color: var(--cv-ink);
-		text-decoration: none;
+	.cv-footer__links {
+		text-transform: none;
 
-		&:hover {
-			text-decoration: underline;
+		a {
+			color: var(--cv-ink);
+			text-decoration: none;
+
+			&:hover {
+				text-decoration: underline;
+			}
 		}
 	}
 }
 
 .cv-footer__left {
 	font-weight: 700;
+}
+
+.cv-footer__right {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px;
 }
 
 /* Desktop 2-column layout (1440px target, >= 1024px) */

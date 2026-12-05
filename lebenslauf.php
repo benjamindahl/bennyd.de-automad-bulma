@@ -1,7 +1,7 @@
 <?php defined('AUTOMAD') or die('Direct access not permitted!'); ?>
 <@ snippets/header.php @>
 
-<main class="cv-page">
+<main class="cv-page" id="top">
 	<div class="cv-sheet">
 		<span class="cv-crosshair cv-crosshair--tl" aria-hidden="true"></span>
 		<span class="cv-crosshair cv-crosshair--tr" aria-hidden="true"></span>
@@ -10,11 +10,7 @@
 
 		<header class="cv-topbar">
 			<div class="cv-topbar__left">
-				<a class="cv-brand" href="@{ cvBackUrl | def ('/') }">
-					<span class="cv-badge">@{ cvBrandBadge | def ('BD') }</span>
-					<span class="cv-brand__label">@{ cvBrandLabel }</span>
-				</a>
-				<a class="cv-back-link" href="@{ cvBackUrl | def ('/') }">@{ cvBackLabel }</a>
+				<a class="cv-home-btn" href="@{ cvBackUrl | def ('/') }">@{ cvHomeLabel | def ('Home') }</a>
 			</div>
 			<div class="cv-topbar__right">
 				<a class="cv-pdf-btn" href="@{ cvPdfUrl | def ('#pdf') }" aria-label="DIN A4 PDF">@{ cvPdfLabel | def ('↓ DIN A4 / PDF') }</a>
@@ -46,7 +42,8 @@
 		<footer class="cv-footer">
 			<p class="cv-footer__left">@{ cvFooterLeft }</p>
 			<div class="cv-footer__right">
-				@{ cvFooterRight | markdown }
+				<div class="cv-footer__links">@{ cvFooterRight | markdown }</div>
+				<a class="cv-top-btn" href="#top" aria-label="Zum Seitenanfang">@{ cvTopLabel | def ('↑') }</a>
 			</div>
 		</footer>
 	</div>
