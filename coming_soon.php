@@ -10,6 +10,8 @@
 	<link rel="stylesheet" href="/packages/bennyd/portfolio/dist/coming-soon.css" />
 </head>
 <body>
-	<main class="coming-soon">@{ text | def ('Coming Soon ...') }</main>
+	<main class="coming-soon">
+		<div class="coming-soon__box">@{ text | def ('Coming Soon ...') }</div>
+	</main>
 </body>
 </html>

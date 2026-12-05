@@ -1,5 +1,5 @@
-@import "@fontsource/fira-code/latin-400.css";
-@import "@fontsource/fira-code/latin-ext-400.css";
+@import "@fontsource/fira-code/latin-700.css";
+@import "@fontsource/fira-code/latin-ext-700.css";
 
 *,
 *::before,
@@ -13,7 +13,7 @@ body {
 	padding: 0;
 	background-color: #ffffff;
 	color: #000000;
-	font-family: 'Fira Code', monospace;
+	font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 .coming-soon {
@@ -21,9 +21,20 @@ body {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	padding: 2rem;
+	padding: 24px;
+}
+
+.coming-soon__box {
+	display: inline-block;
+	max-width: 100%;
+	background: #ffffff;
+	color: #000000;
+	padding: 16px 32px;
+	border: 2px solid #000000;
+	box-shadow: 4px 4px 0 #000000;
+	font-size: 40px;
+	font-weight: 700;
+	line-height: 1.15;
+	letter-spacing: 0.05em;
 	text-align: center;
-	text-transform: uppercase;
-	letter-spacing: 0.08em;
-	font-size: clamp(1rem, 2.5vw, 1.5rem);
 }
