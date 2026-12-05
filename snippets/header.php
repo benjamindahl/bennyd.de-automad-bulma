@@ -1,6 +1,6 @@
 <?php defined('AUTOMAD') or die('Direct access not permitted!'); ?>
 <!doctype html>
-<html lang="en">
+<html lang="@{ :lang | def('de') }">
 <head>
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<?php if (substr(AM_VERSION, 0, 1) == '1') { ?>
