@@ -158,6 +158,12 @@
 	}
 }
 
+.cv-topbar__right {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
 .cv-pdf-btn {
 	display: inline-block;
 	background: var(--cv-ink);
@@ -172,6 +178,29 @@
 		background: #ffffff;
 		color: var(--cv-ink);
 	}
+}
+
+.cv-lang-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	background: #ffffff;
+	color: var(--cv-ink);
+	padding: 6px 10px;
+	border: var(--cv-border);
+	box-shadow: 3px 3px 0 #000000;
+	text-decoration: none;
+	line-height: 1.2;
+
+	&:hover {
+		background: var(--cv-ink);
+		color: #ffffff;
+	}
+}
+
+.cv-lang-btn__icon {
+	display: block;
+	flex-shrink: 0;
 }
 
 .cv-badge {
