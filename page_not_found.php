@@ -1,17 +1,17 @@
 <?php defined('AUTOMAD') or die('Direct access not permitted!'); ?>
-<@ snippets/header.php @>
-
-	<@ snippets/navbar.php @>
-	<section class="section">
-		<div class="container content">			
-			<span class="icon is-large">
-				<span class="far fa-frown fa-3x"></span>
-			</span>
-			<br />
-			<br />
-			<div class="is-size-4"><strong>404</strong> &ndash; Page Not Found!</div>
-			<br />
-		</div>
-	</section>
-	
-<@ snippets/footer.php @>
+<!doctype html>
+<html lang="@{ :lang | def('de') }">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>404 | @{ sitename }</title>
+	<@ with @{ favicon } @><link href="@{ :file }" rel="shortcut icon" type="image/x-icon" /><@ end @>
+	<@ with @{ appleTouchIcon } @><link href="@{ :file }" rel="apple-touch-icon" /><@ end @>
+	<link rel="stylesheet" href="/packages/bennyd/portfolio/dist/page-not-found.css" />
+</head>
+<body>
+	<main class="not-found">
+		<div class="not-found__box">404</div>
+	</main>
+</body>
+</html>
