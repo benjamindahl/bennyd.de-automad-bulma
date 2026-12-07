@@ -1097,13 +1097,17 @@ h3.cv-subheading {
 			font-size: 7.2pt;
 		}
 
+		.cv-a4-body {
+			grid-template-columns: minmax(0, 1fr) 72mm;
+		}
+
 		.cv-a4-left {
 			padding: 3mm 4.5mm;
 		}
 
 		.cv-a4-right {
-			padding: 3mm;
-			gap: 2.2mm;
+			padding: 2.5mm;
+			gap: 1.8mm;
 		}
 
 		.cv-section {
@@ -1148,29 +1152,29 @@ h3.cv-subheading {
 		}
 
 		.cv-a4-right > .am-block {
-			padding: 2.2mm 2.5mm;
-			font-size: 6.6pt;
-			line-height: 1.26;
+			padding: 1.8mm 2.2mm;
+			font-size: 6.3pt;
+			line-height: 1.23;
 
 			h2 {
-				margin-bottom: 1.2mm;
-				padding-bottom: 0.8mm;
-				font-size: 7.8pt;
+				margin-bottom: 1mm;
+				padding-bottom: 0.7mm;
+				font-size: 7.4pt;
 
 				&[data-badge]::before {
-					min-width: 4mm;
-					height: 4mm;
-					font-size: 6.8pt;
+					min-width: 3.8mm;
+					height: 3.8mm;
+					font-size: 6.5pt;
 				}
 			}
 
 			h3 {
-				margin: 1.2mm 0 0.4mm;
-				font-size: 6.9pt;
+				margin: 1mm 0 0.3mm;
+				font-size: 6.5pt;
 			}
 
 			p {
-				margin-bottom: 0.8mm;
+				margin-bottom: 0.6mm;
 			}
 		}
 

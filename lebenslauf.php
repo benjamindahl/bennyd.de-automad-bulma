@@ -4,7 +4,7 @@ $isPrintMode = isset($_GET['print']) && $_GET['print'] !== '0';
 ?>
 <@ snippets/header.php @>
 
-<main class="cv-page<?php echo $isPrintMode ? ' cv-page--print' : ''; ?>" id="top">
+<main class="cv-page<?php echo $isPrintMode ? ' cv-page--print' : ''; ?>" id="top" data-print-pages="@{ cvPrintPages | def ('3') }">
 	<div class="cv-sheet">
 		<span class="cv-crosshair cv-crosshair--tl" aria-hidden="true"></span>
 		<span class="cv-crosshair cv-crosshair--tr" aria-hidden="true"></span>
@@ -119,11 +119,12 @@ $isPrintMode = isset($_GET['print']) && $_GET['print'] !== '0';
 	var stack = document.createElement('div');
 	stack.className = 'cv-a4-stack';
 
-	if (sideBlocks.length === 3) {
-		var sBadges = ['A', 'B', 'C'];
+	var isSingle = pageRoot.getAttribute('data-print-pages') === '1' || sideBlocks.length === 3;
+	if (isSingle) {
+		var sBadges = sideBlocks.length === 3 ? ['A', 'B', 'C'] : [null, 'A', 'B', 'C'];
 		sideBlocks.forEach(function (blk, idx) {
 			var h2 = blk.querySelector('h2');
-			if (h2) h2.setAttribute('data-badge', sBadges[idx]);
+			if (h2 && sBadges[idx]) h2.setAttribute('data-badge', sBadges[idx]);
 		});
 		stack.appendChild(buildPage(1, 1, hero, mainBlocks, sideBlocks));
 		sheet.replaceWith(stack);
