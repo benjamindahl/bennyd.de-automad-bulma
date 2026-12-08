@@ -7,10 +7,10 @@
     "build:css": "sass src/scss/main.scss dist/portfolio.css --style=compressed --no-source-map",
     "build:coming-soon": "esbuild src/css/coming-soon.css --bundle --minify --loader:.woff2=file --loader:.woff=file --asset-names=fonts/[name] --outfile=dist/coming-soon.css",
     "build:404": "esbuild src/css/page-not-found.css --bundle --minify --loader:.woff2=file --loader:.woff=file --asset-names=fonts/[name] --outfile=dist/page-not-found.css",
-    "build:js": "esbuild src/js/main.js --bundle --minify --outfile=dist/portfolio.js",
+    "build:js": "esbuild src/js/main.ts --bundle --minify --outfile=dist/portfolio.js",
     "build": "npm run build:css && npm run build:coming-soon && npm run build:404 && npm run build:js",
     "watch:css": "sass src/scss/main.scss dist/portfolio.css --watch",
-    "watch:js": "esbuild src/js/main.js --bundle --outfile=dist/portfolio.js --watch",
+    "watch:js": "esbuild src/js/main.ts --bundle --outfile=dist/portfolio.js --watch",
     "watch": "npm run watch:css & npm run watch:js & wait"
   },
   "devDependencies": {

@@ -208,5 +208,8 @@ $isPrintMode = isset($_GET['print']) && $_GET['print'] !== '0';
 })();
 </script>
 <?php endif; ?>
+<?php if (!$isPrintMode): ?>
+<script defer src="/packages/bennyd/portfolio/dist/portfolio.js"></script>
+<?php endif; ?>
 </body>
 </html>
